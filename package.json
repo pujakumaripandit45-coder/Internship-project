@@ -1,0 +1,13 @@
+{
+  "name": "restaurant-order-app",
+  "version": "1.0.0",
+  "description": "Complete restaurant order management system",
+  "scripts": {
+    "client":"cd frontend && npm run dev",
+    "server":"cd backend && npm run dev",
+    "start":"concurrently \"npm run client\" \"npm run server\""
+  },
+  "keywords": ["restaurant", "menu", "orders", "react", "nodejs", "mongodb"],
+  "author": "Restaurant App",
+  "license": "MIT"
+}
